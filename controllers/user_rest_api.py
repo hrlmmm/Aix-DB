@@ -78,7 +78,6 @@ async def login(request: Request, body: LoginRequest):
     """
     username = body.username
     password = body.password
-
     # 调用用户服务进行验证
     user = await authenticate_user(username, password)
     if user:

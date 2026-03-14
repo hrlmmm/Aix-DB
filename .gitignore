@@ -69,3 +69,5 @@ examples/
 !config/**/*.py
 !constants/
 !constants/**/*.py
+项目详情.md
+LEARNING_GUIDE.md

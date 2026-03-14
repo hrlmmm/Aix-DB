@@ -106,17 +106,17 @@ app.config.REQUEST_TIMEOUT = int(os.getenv("SANIC_REQUEST_TIMEOUT", 300))  # 5�
 app.config.KEEP_ALIVE_TIMEOUT = int(os.getenv("SANIC_KEEP_ALIVE_TIMEOUT", 120))  # 2分钟
 
 # 添加api docs
-app.extend(
-    config={
-        "OAS_PATH_TO_REDOC_HTML": "docs/redoc.html",
-        "OAS_PATH_TO_SWAGGER_HTML": "docs/swagger.html",
-        "OAS_UI_DEFAULT": "swagger",
-        "OAS_VERSION": "3.1.0",
-        "OAS_TITLE": "Aix-DB API",
-        "OAS_DESCRIPTION": "Aix-DB API 接口文档",
-        "OAS_VERSION_STRING": "1.0.0",
-    }
-)
+# app.extend(
+#     config={
+#         "OAS_PATH_TO_REDOC_HTML": "docs/redoc.html",
+#         "OAS_PATH_TO_SWAGGER_HTML": "docs/swagger.html",
+#         "OAS_UI_DEFAULT": "swagger",
+#         "OAS_VERSION": "3.1.0",
+#         "OAS_TITLE": "Aix-DB API",
+#         "OAS_DESCRIPTION": "Aix-DB API",
+#         "OAS_VERSION_STRING": "1.0.0",
+#     }
+# )
 
 app.route("/")(lambda _: empty())
 

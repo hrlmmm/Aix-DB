@@ -15,7 +15,7 @@ from constants.code_enum import SysCodeEnum
 
 class CustomJSONEncoder(json.JSONEncoder):
     """
-    自定义的 JSON 编码器，用于处理日期类型、numpy 数组等
+    自定义的 JSON 编码器,用于处理日期类型、numpy 数组等
     """
 
     def default(self, obj):

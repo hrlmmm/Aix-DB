@@ -531,4 +531,4 @@ class MinioUtils:
         except Exception as e:
             logger.error(f"解析MinerU返回结果失败: {e}")
             raise MyException(SysCode.c_9999, "OCR解析结果异常") from e
-            raise MyException(SysCode.c_9999, "OCR解析结果异常") from e
+

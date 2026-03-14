@@ -1,3 +1,5 @@
+-- Active: 1773413351480@@127.0.0.1@5432@aix_db
+-- Active: 1773393904771@@127.0.0.1@15432
 -- PostgreSQL 初始化脚本
 -- 只包含核心业务表：t_datasource, t_datasource_field, t_datasource_table, t_user, t_user_qa_record
 
